@@ -344,6 +344,12 @@
     "attribution": "Skogsrådet är ett initiativ av konst- och designkollektivet <nhn>Nonhuman Nonsense</nhn>, som har fått finansiering från <vinnova>Vinnova (ref. nr. 2025-00344)</vinnova>.",
     "moreInfo": "För mer information, se council-of-forest.com"
   },
+  "loading": {
+    "slow": "Det tar längre tid än väntat…",
+    "busyRetryIn": "AI:n är överbelastad — försöker igen om {{seconds}} s…",
+    "errorRetryIn": "AI:n svarade inte — försöker igen om {{seconds}} s…",
+    "retrying": "Försöker igen…"
+  },
   "error": {
     "title": "FEL",
     "message": "Något gick snett...\nRådet kan inte fortsätta",
