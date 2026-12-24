@@ -59,12 +59,12 @@
     "languages": {
       "en": {
         "provider": "inworld",
-        "llmModel": "google-ai-studio/gemini-2.5-flash",
+        "llmModel": "google-ai-studio/gemini-3.5-flash-lite",
         "transcriptionModel": "soniox/stt-rt-v4"
       },
       "sv": {
         "provider": "inworld",
-        "llmModel": "google-ai-studio/gemini-2.5-flash",
+        "llmModel": "google-ai-studio/gemini-3.5-flash-lite",
         "transcriptionModel": "soniox/stt-rt-v4"
       }
     }
@@ -99,6 +99,6 @@
       }
     }
   },
-  "speakerClassifierModel": "google-ai-studio/gemini-2.5-flash",
+  "speakerClassifierModel": "google-ai-studio/gemini-3.5-flash-lite",
   "autoplayEarliestMeetingDate": "2026-06-29T00:00:00.000Z"
 }
